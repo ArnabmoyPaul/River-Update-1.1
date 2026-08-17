@@ -1,0 +1,525 @@
+1    KUR-001    Kurigram    Bhurungamari    Andhari Jhar    Baruitari    Baruitari    26.062977    89.702364    99107060702    Mogalkata GPS    2    1
+2    KUR-002    Kurigram    Bhurungamari    Bhurungamari    Bagh Bhandar    Bagh Bhandar    26.115242    89.652390    99107060501    Purbabag Bhandar GPS    2    2
+3    KUR-003    Kurigram    Bhurungamari    Bhurungamari    Bagbhandar    Sonatoli    26.105260    89.649104    91107060204    Sonatali GPS    2    3
+4    KUR-004    Kurigram    Bhurungamari    Bhurungamari    Dewan Khamar    Dewan Khamar    26.101111    89.678333    99107060503    Purba Dewaner Khamar GPS    1    4
+5    KUR-005    Kurigram    Bhurungamari    Bhurungamari    Khamarpatra Nabish    Khamarpatra Nabish    26.112660    89.635771    91107060207    Khamarpatra Nabish GPS    2    5
+6    KUR-006    Kurigram    Bhurungamari    Boldia    Parsuramer Kuti     Parsuramer Kuti     26.089444    89.776667    99107060801    Parsuramer Kuti GPS    2    6
+7    KUR-007    Kurigram    Bhurungamari    Joymanirhat    Bara Khatamari    Bara Khatamari    26.079412    89.656334    99107060604    Phul Kumarpar GPS    2    7
+8    KUR-008    Kurigram    Bhurungamari    Pathardubi    Pathardubi    Pathardubi    26.131389    89.621667    91107060901    Dakshin Pathardubi GPS    1    8
+9    KUR-009    Kurigram    Bhurungamari    Shilkhuri    Uttar Tilai    Uttar Tilai    26.187222    89.680556    91107060707    Horirhat GPS    2    9
+10    KUR-012    Kurigram    Kurigram Sadar    Bhogdanga    Bhogdanga    Uttar Kumorpur    25.896767    89.665064    91107020606    Shukhan Dighirpar GPS    1    10
+11    KUR-013    Kurigram    Kurigram Sadar    Bhogdanga    Madhabram    Madhabram    25.840266    89.677330    99107020605    Maidipur GPS    1    11
+12    KUR-015    Kurigram    Kurigram Sadar    Holokhana    Bherbheri    Bherbheri    25.844624    89.623185    91107020713    Up Office GPS    2    12
+13    KUR-016    Kurigram    Kurigram Sadar    Mogalbachha    Char Sitai Jhar    Char Sitai Jhar    25.772860    89.687546    91107020302    Char Sitai Jhar GPS    2    13
+14    KUR-017    Kurigram    Kurigram Sadar    Mogalbachha    Malbhanga    Kaktirpar Mistri Para    25.753711    89.660627    99107020903    Kektirpar GPS    2    14
+15    KUR-018    Kurigram    Kurigram Sadar    Mogalbachha    Malbhanga    Malbhanga    25.758780    89.657184    91107020304    Malbhanga GPS    2    15
+16    KUR-019    Kurigram    Kurigram Sadar    Punchgachhi    Arazi Kadamtala    Garuhara    25.796759    89.713872    91107020402    1 No. Kadamtali GPS    2    16
+17    KUR-020    Kurigram    Kurigram Sadar    Punchgachhi    Chhatrapur    Chhatrapur    25.812275    89.695355    91107020403    Panchgachi Ashrafia GPS    2    17
+18    KUR-021    Kurigram    Kurigram Sadar    Punchgachhi    Chhatrapur    Chhatrapur    25.814584    89.716432    91107020401    Panchgachi GPS    2    18
+19    KUR-022    Kurigram    Nageshwari    Bamandanga    Bamandanga    Kuti Bamandanga    25.989680    89.732837    91107040303    Kuti Bamandanga GPS    1    19
+20    KUR-024    Kurigram    Phulbari    Bara Bhita    Paschim Dhaniram    Paschim Dhaniram    25.911157    89.550810    91107050515    Char Dhaniram GPS    2    20
+21    KUR-025    Kurigram    Phulbari    Bara Bhita    Purba Dhaniram    Purba Dhaniram    25.903591    89.567775    91107050503    Dhaniram GPS    2    21
+22    KUR-027    Kurigram    Phulbari    Bhanagmore    Khochabari    Khochabari    25.888995    89.629979    99107050503    Dakshin Khochabari GPS    1    22
+23    KUR-029    Kurigram    Rajarhat    Bidyananda    Sukdeb    Sukdeb    25.760832    89.528407    91107070504    Sukhdeb GPS    2    23
+24    KUR-030    Kurigram    Rajarhat    Chhinai    Kalua    Kalua    25.873747    89.567557    99107070901    Kalua GPS    2    24
+25    KUR-031    Kurigram    Rajarhat    Chhinai    Kismat Paik Para    Paik Para    25.833681    89.561357    91107070905    Paikpara GPS    1    25
+26    KUR-032    Kurigram    Rajarhat    Gharialdanga    Khalisa Nakhenda    Khalisa Nakhenda    25.797240    89.494026    91107070105    Putikata GPS    2    26
+27    KUR-033    Kurigram    Rajarhat    Gharialdanga    Paschim Debottar    Paschim Debottar    25.802915    89.503915    91107070103    Singgar Dabrihat GPS    2    27
+28    KUR-034    Kurigram    Rajarhat    Nazimkhan    Ramkrishna    Ramkrishna    25.735351    89.541984    91107070704    Bachhra GPS    2    28
+29    KUR-035    Kurigram    Rajarhat    Omar Majid    Balakandi    Balakandi    25.750573    89.597831    91107070606    Panthabari Balakandi GPS    1    29
+30    KUR-036    Kurigram    Rajarhat    Omar Majid    Pantha Para    Pantha Para    25.766716    89.595473    91107070605    Farker Hat GPS    1    30
+31    KUR-037    Kurigram    Rajarhat    Omar Majid    Taluk Subal    Nawdabas    25.737576    89.583472    91107070608    Nawdabash GPS    2    31
+32    KUR-038    Kurigram    Rajarhat    Rajarhat    Chandamari    Chandamari    25.773923    89.527278    91107070307    Chandamari GPS    2    32
+33    KUR-039    Kurigram    Rajarhat    Rajarhat    Chhat Mallikbeg    Botlapara    25.793811    89.523234    91107070304    Botlar Par GPS    2    33
+34    KUR-040    Kurigram    Rajarhat    Rajarhat    Harishwar Taluk    Harishwar Taluk    25.819198    89.534247    91107070301    Hariswar Taluk GPS    1    34
+35    KUR-041    Kurigram    Rajarhat    Rajarhat    Putikata    Putikata    25.804195    89.520177    91107070308    Sundargram Putikata GPS    1    35
+36    KUR-044    Kurigram    Raumari    Jadur Char    Jadur Char    Jadur Char Natungram    25.524394    89.804922    91107080508    Jadur Char Natungram  GPS    1    36
+37    KUR-047    Kurigram    Raumari    Raumari    Rahumari Alga    Phulbari    25.539314    89.845394    99107080409    Phulbari GPS    1    37
+38    KUR-051    Kurigram    Raumari    Saulmari    Saulmari    Saulmari    25.581144    89.854894    99107080207    Saulmari GPS    1    38
+39    KUR-052    Kurigram    Ulipur    Bazra    Kalapani Bazra    Kalapani Bazra    25.590024    89.595287    91107011011    Bazra GPS    2    39
+40    KUR-053    Kurigram    Ulipur    Bazra    Kalapani Bazra    Kalapani Bazra    25.596102    89.586979    91107011002    Kalapani Bazra GPS    1    40
+41    KUR-054    Kurigram    Ulipur    Hatia    Hijli    Natun Anantapur    25.697744    89.660744    99107010808    Natun Anantapur Girl's GPS    2    41
+42    KUR-055    Kurigram    Ulipur    Hatia    Ramrampur Kismat    Ramrampur    25.678461    89.671098    91107011201    Balachar Ramrampur GPS    1    42
+43    KUR-056    Kurigram    chilmari    Thanahat    Mouza Thana    Pantna    25.563389    89.630401    91107030204    Rajarvita GPS    2    43    Working drawing  not send from HQ
+44    KUR-057    Kurigram    Kurigram Sadar    Halokhana    Suvarkuti    Bherbheri    25.843220    89.627110    91107020704    Suvarkuti GPS    1    44
+45    KUR-058    Kurigram    Kurigram Sadar    Holokhana    Suvarkuti    Char Suvarkuti    25.843956    89.642693    91107020709    Char Suvarkuti GPS    1    45
+46    KUR-059    Kurigram    Phulbari    Bara Bhita    Uttar Bara Bhita    Shollidhara    24.377500    89.369167    99707059013    Shollidhara GPS    2    46    Working drawing  not send from HQ
+47    KUR-060    Kurigram    Phulbari    Bhangamore    Nazar Mamud     Nazar Mamud     25.914650    89.616380    91107050310    Najor Mamud GPS    1    47
+48    KUR-061    Kurigram    Phulbari    Borovita    Boroloi     Boroloi     25.902140    89.588910    99107050405    Paschim Baroloi GPS    1    48
+49    KUR-062    Kurigram    Raumari    Shoulmari     Shoulmari     Shoulmari Chattolarkanda    25.595880    89.862620    91107080204    Goytapara GPS    1    49    Working drawing  not send from HQ
+50    KUR-063    Kurigram    Raumari    Raumari    chuliyar char    Chaktabari    25.540780    89.812400    91107080404    Chaktabari GPS    1    50
+51    KUR-064    Kurigram    Raumari    Jadur Char    Komorvanga    Monichakandi    25.483130    89.799050    99707089302    Komorvangi Pakhiura GPS    1    51
+52    KUR-065    Kurigram    Raumari    Char Shoulmari     Babua bashdaha    Char Shoulmari     25.651830    89.804860    91107080307    Char Shoulmari GPS    2    52
+53    KUR-066    Kurigram    Raumari    Jadurchar    pahartali    Bokanda Beparipara     25.310160    89.484640    91107080503    Bokbandha GPS    1    53    Working drawing  not send from HQ
+54    KUR-067    Kurigram    Raumari    Dantbhanga    Kauniar char    Purba Kauniar Char     25.662000    89.849000    99107080106    Char Goytapara GPS    2    54    Working drawing  not send from HQ
+55    KUR-068    Kurigram    Raumari    Bandobar    kolabari    Khonjonmara    25.589430    89.817280    91107080304    Bawair Gram GPS    1    55    Working drawing  not send from HQ
+1    LAL-001    Lalmonirhat    Hatibandha    Goddimari    Chhayani Pittiphata    Chhayani Pittiphata    26.190556    89.062308    99106050206    Chhayani Pittiphata GPS    1    56
+2    LAL-002    Lalmonirhat    Hatibandha    Goddimari    Madhya Goddimari    Madhya Goddimari    26.184965    89.096693    99106050201    Uttar Madhya Goddimari GPS    2    57
+3    LAL-003    Lalmonirhat    Hatibandha    Goddimari    Nij Goddimari    Goddimari    26.170421    89.097898    91106050301    Goddimari GPS    1    58
+4    LAL-004    Lalmonirhat    Hatibandha    Goddimari    Nij Goddimari    Nij Goddimari    26.183434    89.092149    99106050204    Nij Goddimari GPS    2    59
+5    LAL-005    Lalmonirhat    Hatibandha    Saniajan    Nij Sekh Sundar    Moluby Para    26.192280    89.069532    99706059233    Nij Sekh Sundar Moulovi Para GPS    2    60
+6    LAL-006    Lalmonirhat    Hatibandha    Saniajan    Nij Sekh Sundar    Nij Sekh Sundar    26.211430    89.050060    91106050109    Per Shekh Sundar GPS    2    61
+7    LAL-007    Lalmonirhat    Hatibandha    Saniajan    Thangzhara    Thangzhara    26.234228    89.031218    91106050111    Char Thengjhara GPS    1    62
+8    LAL-009    Lalmonirhat    Hatibandha    Sindurna    Dakshin Sindurna    Sindurna    26.117360    89.133312    91106051001    Hatibandha GPS    1    63
+9    LAL-010    Lalmonirhat    Kaligang    Bhotemari    Soulmari    Soulmari    25.995428    89.147609    91106020110    Kalikapur GPS    2    64
+10    LAL-011    Lalmonirhat    Kaligang    Kakina    Mahishamuri    Mahishamuri    25.911307    89.239583    91706029002    Mohishamuri Sukher Char Gusccha Gram GPS    1    65
+11    LAL-012    Lalmonirhat    Kaligang    Kakina    Rudreshwar    Rudreshwar    25.907209    89.251614    99706029064    Char Rudreshwar Pashchimpara GPS    1    66
+12    LAL-013    Lalmonirhat    Lalmonirhat Sadar    Barabari    Baliram    Baliram    25.879399    89.535772    91106040207    Sonatala GPS    1    67
+13    LAL-014    Lalmonirhat    Lalmonirhat Sadar    Barabari    Khedabagh    Khedabagh    25.873122    89.544350    91106040203    Chiramalli GPS    2    68
+14    LAL-016    Lalmonirhat    Lalmonirhat Sadar    Kulaghat    Kulaghat    Char Kulaghat    25.925006    89.508980    91106041005    Char Kulaghat GPS    1    69
+15    LAL-017    Lalmonirhat    Lalmonirhat Sadar    Mogalhat    Itapota    Itapota    25.959072    89.467749    99106040104    Itapota GPS    2    70
+16    LAL-018    Lalmonirhat    Patgram    Baura    Jamgram    Jamgram    26.222778    89.073611    91106030707    Suyer Kushi GPS    1    71
+17    LAL-019    Lalmonirhat    Patgram    Dahagram    Angurpota    Angurpota    26.316573    88.930664    99706039013    Sardarpara GPS    1    72
+18    LAL-020    Lalmonirhat    Patgram    Dahagram    Angurpota    Dahgram    26.325253    88.933427    91106030504    Arazi Kharibari GPS    1    73
+19    LAL-022    Lalmonirhat    Patgram    Kuchlibari    Kuchlibari    Kuchlibari    26.306750    89.046664    91106030603    1 No. Kuchlibari GPS    1    74
+20    LAL-023    Lalmonirhat    Patgram    Kuchlibari    Panbari    Panbari    26.320300    89.011078    91106030606    Panbari GPS    2    75
+21    LAL-024    Lalmonirhat    Hatibandha    Patikapara    Uttar Parulia    Uttar Parulia    26.095467    89.131862    91106050803    Uttar Parulia GPS        76
+22    LAL-025    Lalmonirhat    Lalmonirhat Sadar    Rajpur    Tajpur    Tajpur    25.850065    89.404370    99106040901    Baniatary GPS        77
+23    LAL-026    Lalmonirhat    Patgram    Sreerampur    Islampur    Islampur    26.395966    88.974735    91106030101    Baniadangi GPS        78
+1    RAN-001    Rangpur    Gangachara    Alam Biditar    Khamar Mohona    Khamar Mohona    25.931667    89.108056    99105021004    Uttam Khamar Mohona United GPS    1    79
+2    RAN-002    Rangpur    Gangachara    Gajaghanta    Maisesur    Maisesur    25.842222    89.293333    91105020710    Char Chhalapak GPS    1    80
+3    RAN-003    Rangpur    Gangachara    Gajaghanta    Ramakanta    Ramakanta    25.844444    89.285556    91105020706    Mahishashur GPS    2    81
+4    RAN-004    Rangpur    Gangachara    Lakshmitari    Mahipur    Sarkartari    25.857222    89.256389    99105020501    Sarkartari GPS    1    82
+5    RAN-005    Rangpur    Kaunia    Kaunia Bala Para    Bangram    Bangram    25.755546    89.422141    91105010607    Bangram GPS    2    83
+6    RAN-006    Rangpur    Pirgachha    Chhaola    Kismat Chhaola    Kismat Chhaola    25.644551    89.511952    99105050507    Char Chhaola Kamarerhat GPS    1    84
+7    RAN-007    Rangpur    Pirgachha    Itakumari    Itakumari    Itakumari    25.715680    89.389670    91105050307    Itakumari GPS    2    85
+8    RAN-008    Rangpur    Pirgachha    Kaikuri    Sulli Para    Sulli Para    25.596679    89.402723    99105050801    Sulli Para GPS    1    86
+9    RAN-009    Rangpur    Pirgachha    Kandi    Taluk Kandi    Taluk Kandi    25.610318    89.483946    99105050901    Taluk Kandi GPS    1    87
+10    RAN-010    Rangpur    Pirgachha    Tambulpur    Tambulpur    Tambulpur    25.644132    89.502418    91105050609    Char Tambulpur GPS    1    88
+11    RAN-011    Rangpur    Pirganj    Chatra    Kataduar    Kataduar    25.312138    89.282147    91105041308    Kataduar Gps    2    89
+12    RAN-012    Rangpur    Pirganj    Tukuria    Atiabari    Atiabari    25.435860    89.177845    99705049030    Atiabari Adabashi Gps    2    90
+13    RAN-013    Rangpur    Pirganj    Tukuria    Dudhiabari    Dudhiabari    25.435501    89.148363    91105040502    Dudhiabari Gps    2    91
+14    RAN-014    Rangpur    Pirganj    Tukuria    Gandharbapur    Gandharbapur    25.432240    89.186261    91105040515    Gandharbapur Gps    2    92
+15    RAN-015    Rangpur    Pirganj    Tukuria    Gopinathpur    Gopinathpur    25.406444    89.195314    91105040505    Gopinathpur Gps    2    93
+16    RAN-017    Rangpur    Pirganj    Tukuria    Par Boalmari    Purba Boalmari    25.414646    89.138589    99705049091    Purba Boalmari Gps    2    94
+17    RAN-018    Rangpur    Taraganj    Ekarchali    Kachna    Kachna    25.825060    89.058063    99705039021    Paschim Kachna Khamar GPS    2    95
+18    RAN-019    Rangpur    Taraganj    Hariarkuti    Khalea Nandaram    Khalea Nandaram    25.774099    89.064298    91105030402    Khiar Danga GPS    2    96
+19    RAN-020    Rangpur    Taraganj    Sayar    Baidyanathpur    Baidyanathpur    25.780251    89.028704    91105030504    Baidyanathpur GPS    2    97
+20    RAN-021    Rangpur    Taraganj    Sayar    Damodarpur    Burir Hat    25.765556    89.035278    91105030503    Burir Hat GPS    2    98
+21    RAN-022    Rangpur    Taraganj    Sayar    Sayar    Sayar Kazipara    25.760321    89.011860    91105030502    Sayar Kazipara GPS    2    99
+22    RAN-023    Rangpur    Taraganj    Sayar    Sayar    Sayar Muchipara    25.755517    88.994962    99705039028    Sayar Muchipara GPS    2    100
+23    RAN-024    Rangpur    Pirganj    Kabilpur    Krishnopur    Krishnopur    25.349899    89.308846    91105041402    Krishnopur GPS        101    Working drawing  not send from HQ
+1    NIL-001    Nilphamari    Domar    Bhogdabari    Danga Para    Danga Para    26.298908    88.776003    99104040107    48 NO. Uttar Danga Para GPS    2    102
+2    NIL-002    Nilphamari    Domar    Bhogdabari    Danga Para    Danga Para    26.292126    88.782559    91104040108    8 No. Abdur Rouf GPS    2    103
+3    NIL-003    Nilphamari    Domar    Bhogdabari    Nij Bhogdabari    Nij Bhogdabari    26.233399    88.790051    99104040108    112 No. Nij Bhogdabari Botolganj GPS    2    104
+4    NIL-004    Nilphamari    Domar    Bhogdabari    Purba Bhogdabari    Bhogdabari    26.248584    88.778211    91104040105    05 No. Bhogdabari Pramanikpara GPS    2    105
+5    NIL-005    Nilphamari    Domar    Bhogdabari    Purba Bhogdabari    Purba Bhogdabari    26.279185    88.802459    99104040101    95 No. Bhogdabari Milonkendra GPS    2    106
+6    NIL-006    Nilphamari    Domar    Bhogdabari    Purba Bhogdabari    Purba Bhogdabari    26.290212    88.810432    99104040105    Purba Bhogdabari GPS    2    107
+7    NIL-007    Nilphamari    Domar    Bhogdabari    Purba Bhogdabari    Uttar Bhogdabari    26.292722    88.791287    91104040106    06 No. Uttar Bhogdabari GPS    2    108
+8    NIL-008    Nilphamari    Domar    Gomnati    Gomnati    Gomnati    26.213930    88.849133    99104040301    93 No. Uttar Gomnati Sarker para GPS    2    109
+9    NIL-009    Nilphamari    Domar    Ketkibari    Chandkhana    Chandkhana    26.214761    88.814724    99104040205    106 No. Purba Chandkhana GPS    2    110
+10    NIL-010    Nilphamari    Domar    Ketkibari    Chandkhana    Chandkhana    26.224663    88.793027    91104040207    16 No. Paschim Chandkhana GPS    2    111
+11    NIL-011    Nilphamari    Domar    Ketkibari    Dakshin Ketakibari    Dalalganj    26.224228    88.840430    91104040202    11 No. Dalalganj GPS    2    112
+12    NIL-012    Nilphamari    Domar    Ketkibari    Uttar Ketakibari    Uttar Ketakibari    26.245823    88.809502    91104040205    13 No. Ketakibari GPS    2    113
+13    NIL-013    Nilphamari    Domar    Panga Matukpur    Panga    MataPanga    26.142408    88.883640    91104040601    37 No. Panga GPS    2    114
+14    NIL-014    Nilphamari    Kishoreganj    Bahagili    Dakshin Bahagili    Hogipara    25.827222    89.013333    91104010403    Bahagili GPS    2    115
+15    NIL-015    Nilphamari    Kishoreganj    Bahagili    Uttar Durakuthi    Uttar Durakuthi    25.882310    89.005538    91104010404    Durakuthi GPS    2    116
+16    NIL-016    Nilphamari    Nilphamari Sadar    Chaora Bargachha    Kismat Dalua    Kismat Dalua    26.042778    88.780000    91104050604    Kisamot Dolua GPS    1    117
+17    NIL-017    Nilphamari    Nilphamari Sadar    Chapra Saramjani    Barua    Barua Gangbar    25.886111    88.951389    91104050807    Barua Gangber GPS    1    118
+18    NIL-018    Nilphamari    Nilphamari Sadar    Kachukata    Dondari    Dondari    25.964444    88.931389    91104050204    Dondari GPS    2    119
+19    NIL-019    Nilphamari    Nilphamari Sadar    Lakshmi Chapa    Kachua    Kachua    26.034444    88.840000    91104051601    Kachua GPS    1    120
+20    NIL-020    Nilphamari    Nilphamari Sadar    Lakshmi Chapa    Lakshmi Chap    Lakshmi Chap    26.033056    88.877222    99104051502    Laksmichap Janglipara GPS    1    121
+21    NIL-021    Nilphamari    Nilphamari Sadar    Panch Pukur    Uttar Shashi    Kachari Para    25.915556    88.911667    91104051105    Purana Kachari GPS    2    122
+22    NIL-022    Nilphamari    Saidpur    Bothlagari    Bara Daha    Bara Daha    25.798889    88.851667    91104060203    Baradaha GPS    2    123
+23    NIL-023    Nilphamari    Saidpur    Khata Madhupur    Khata Madhupur    Balapara    25.841944    88.983889    91104060402    Madhupur GPS    2    124
+24    NIL-024    Nilphamari    Saidpur    Khata Madhupur    Musarat Dhulia    Musarat Dhulia    25.817778    88.980000    91104060404    Khalisha Dhulia GPS    2    125
+25    NIL-025    Nilphamari    Saidpur    Kushiram Belpukur    Chaora    Chaora Balapara    25.855556    88.931667    91104061002    Chaora GPS    2    126
+26    NIL-026    Nilphamari    Saidpur    Kushiram Belpukur    Purba Belpukur    Purba Belpukur    25.841944    88.934167    99104060202    Purba Belpukur Saipai GPS    2    127
+1    GAI-001    Gaibandha    Fulchhari    Kanchi Para    Dhanar Para    Dhanar Para    25.316944    89.583056    99108040103    Dhanar Para GPS    2    128
+2    GAI-002    Gaibandha    Fulchhari    Kanchi Para    Madaner Para    Madaner Para    25.325833    89.586667    91108040113    Madaner Para GPS    2    129
+3    GAI-003    Gaibandha    Fulchhari    Udakhali    Chhalua    Purba Chhalua    25.265279    89.588672    91108040206    Kathur GPS    2    130
+4    GAI-004    Gaibandha    Fulchhari    Udakhali    Kathur    Dakshin Kathur    25.265865    89.599004    99108040307    Dakshin Kathur GPS    2    131
+5    GAI-005    Gaibandha    Gobindaganj    Horirampur    Ramchandapur    Ramchandapur    25.194153    89.490071    91108020901    Ramchandapur Gps    2    132
+6    GAI-006    Gaibandha    Gobindaganj    Katabari    Fulhar    Fulhar    25.221690    89.310219    91108020202    Fulhar Gps    2    133
+7    GAI-007    Gaibandha    Gobindaganj    Mohimaganj    khordogopalpur    Gopalpur    25.107922    89.469696    91108021603    Gopalpur-02 Gps    2    134
+8    GAI-008    Gaibandha    Gobindaganj    Rakhal Buruz    Chhotoari Rampur    Chhotoari Rampur    25.157459    89.439410    91108021008    Avi Rampur GPS    2    135
+9    GAI-009    Gaibandha    Gobindaganj    Rakhal Buruz    Rakhal Buruz    Rakhal Buruz    25.158794    89.461389    91108021009    Rakhal Buruz 1 No. Gps    2    136
+10    GAI-010    Gaibandha    Gobindaganj    Shakhahar    Banihali    Banihali    25.166279    89.273930    91108020310    Banihali Gps    2    137
+11    GAI-011    Gaibandha    Gobindaganj    Shalmara    Pocharia    Pocharia    25.092919    89.463668    91108021701    Pocharia Gps    2    138
+12    GAI-012    Gaibandha    Gobindaganj    Shibpur    Rudra Nagar    Rudra Nagar    25.137706    89.419895    99108021503    Rudra Nagar GPS    1    139
+13    GAI-013    Gaibandha    Gobindaganj    Shibpur    Khiribari    Khiribari    25.110432    89.440050    99108021502    Khiribari GPS    2    140
+14    GAI-014    Gaibandha    Gobindaganj    Taluk Kanupur    Taluk Kanupur    Taluk Kanupur    25.204620    89.402972    91108020701    Taluk Kanupur Model Gps    2    141
+15    GAI-015    Gaibandha    Sadullapur    Damodarpur    Bhangamor    Uttar Bhangamor    25.465011    89.442749    91108050306    Bhangamor GPS    2    142
+16    GAI-016    Gaibandha    Sadullapur    Damodarpur    Damodarpur    Uttar Damodarpur    25.456272    89.472413    91108050304    Uttar Damodarpur Gps    1    143
+17    GAI-017    Gaibandha    Sadullapur    Naldanga    Khamar Dasalia    Khamar Dasalia    25.481952    89.493988    91108050204    Khamar Dasalia GPS    2    144
+18    GAI-018    Gaibandha    Sadullapur    Naldanga    Manduar    Manduar    25.466278    89.470554    91108050203    Manduar Para GPS    2    145
+19    GAI-019    Gaibandha    Sadullapur    Naldanga    Sreerampur    Purba Sreerampur    25.485226    89.450406    91108050205    Purba Sreerampur GPS    2    146
+20    GAI-020    Gaibandha    Sadullapur    Rasulpur    Bara Daudpur    Uttar Bara Daudpur    25.442342    89.404804    91108050109    Uttar Bara Daudpur GPS    1    147
+21    GAI-022    Gaibandha    Saghata    Ghuridaha    Matharpara    Matharpara    25.119478    89.543334    91108060602    Kamalpur Gps    2    148
+22    GAI-023    Gaibandha    Saghata    Jamurbari    Basanterpara    Basanterpara    25.047316    89.562264    91108060804    Basanterpara Gps    2    149
+23    GAI-024    Gaibandha    Saghata    Kochua    Osmanerpara    Osmanerpara    25.115709    89.516020    91108060502    Osmanerpara Gps    2    150
+24    GAI-025    Gaibandha    Saghata    Kochua    Sotitola    Sotitola    25.097042    89.514714    91108060503    Sotitola Gps    2    151
+25    GAI-026    Gaibandha    Saghata    Muktinagar    Dhanaruha    Dhanaruha    25.161355    89.568539    91108060401    Dhanaruha Gps    1    152
+26    GAI-028    Gaibandha    Saghata    Muktinagar    Shyampur    Shyampur    25.159524    89.551606    91108060404    Shyampur Gps    1    153
+27    GAI-029    Gaibandha    Sundarganj    Chandipur    Chandipur    Chandipur    25.493655    89.631558    91108070101    Chandipur Gps    1    154
+28    GAI-031    Gaibandha    Sundarganj    Chandipur    Sicha    Sicha    25.329286    89.534936    91108070103    Sicha 2 No.  GPS    2    155
+29    GAI-032    Gaibandha    Sundarganj    Kapashiya    Bhati Kapashiya    Bhati Kapashiya    25.457626    89.631019    91108071404    Putimary Gps    2    156
+30    GAI-033    Gaibandha    Sundarganj    Sreepur    South sreepur    South sreepur    25.429073    89.610713    91108070201    Sreepur Chengmary Gps    2    157
+31    GAI-034    Gaibandha    Sundarganj    Sreepur    Uttar Sreepur    Uttar Sreepur    25.441577    89.620249    91108070207    Bouljan Gps    1    158
+32    GAI-035    Gaibandha    Saghata    Bonarpara    Shimultari    Shimultair    25.95915    89.313904    91108061001    Bonarpara Adorsho GPS    2    159
+33    GAI-036    Gaibandha    Saghata    Jumarbari    Amdirpara    Amdirpara    25. 42410    89.332712    91108060807    Amdirpara GPS    2    160
+34    GAI-037    Gaibandha    Sundarganj    Chaporhati    Poschim Chaporhati    Poschim Chaporhati    25.273989    89.321216    91108070607    Kushtari GPS    2    161
+35    GAI-038    Gaibandha    Gaibandha Sadar    Kamarjani    karaibary    karaibary    25°23'14.20"N     89°37'39.70"E     108010203    Batikamari GPS    2    162
+36    GAI-039    Gaibandha    Gaibandha Sadar    1No Laxmipur    Mouja Malibari    Mouja Malibari    25°25'10.04"N    89°33'46.39"E    99708019004    Mouja Malibari Moddho Para GPS    2    163
+37    GAI-040    Gaibandha    Gaibandha Sadar    1No Laxmipur    Gobindopur    Bonkuthy    25°25'48.68"N    89°30'53.48"E    91108011203    Laxmipur GPS    2    164
+38    GAI-041    Gaibandha    Gaibandha Sadar    Bollomjhar    Kholabari    Kholabari    25°20'50.30"N    89°29'56.20"E    91108011302    Raghunathpur GPS    2    165
+39    GAI-042    Gaibandha    Gaibandha Sadar    1No Laxmipur    Moddho Malibari     Moddho Malibari     25°25'54.00"N    89°33'29.20"E    91108011205    Lenga GPS    2    166
+40    GAI-043    Gaibandha    Gaibandha Sadar    Kholahaty    Analer Tari    Analer Tari    25°21'47.21"N    89°34'05.57"E    91108011107    Analer Tari GPS    2    167
+41    GAI-044    Gaibandha    Gaibandha Sadar    Kholahaty    Kismat Balua    Kismat Balua    25°21'18.20"N    89°31'58.75"E    91108011106    Kismat Balua GPS    2    168
+1    BOG-001    Bogura    Gabtali    Dakshinpara    Uzgram    Uzgram    24.98831    89.42901    91110030101    Uzgram Gps    2    169
+2    BOG-002    Bogura    Gabtali    Durgahata    Bhandara    Bhandara    24.84242    89.51334    91110031008    Bhandara Ponipara GPS    2    170
+3    BOG-003    Bogura    Gabtali    Mahishaban    Mahishaban    Mahishaban    24.82767    89.47369    91110030708    Poschim Mahishaban GPS    2    171
+4    BOG-004    Bogura    Gabtali    Mahishaban    Ranir Para    Par Ranir Para    24.84794    89.49144    91110030704    Par Ranir Para GPS    1    172
+5    BOG-005    Bogura    Gabtali    Nasipur    Itali    Bara Itali    24.76497    89.4739    99110030902    Bara Itali GPS    1    173
+6    BOG-006    Bogura    Gabtali    Nasipur    Nasipur    Harrerdighi    24.79668    89.47909    91110030201    Horrerdighi GPS    2    174
+7    BOG-007    Bogura    Gabtali    Nepaltali    Dhananjoy    Bil Sarolia    24.89734    89.49136    91110031101    Bil Sorolia GPS    1    175
+8    BOG-008    Bogura    Gabtali    Nepaltali    Dhananjoy    Dhananjoy    24.89213    89.49686    91110031107    Dhananjoy GPS    1    176
+9    BOG-009    Bogura    Gabtali    Nepaltali    Dhananjoy    Uttar Kaludanga    24.88851    89.5133    99110030502    Uttar Kaludanga GPS    2    177
+10    BOG-010    Bogura    Gabtali    Ramshanpur    Hosenpur    Hosenpur    24.92881    89.4457    91110030504    26 No. Hosenpur Gps    1    178
+11    BOG-011    Bogura    Gabtali    Sonarai    Jamirbaria    Jamirbaria    24.97073    89.44576    99110030208    Jamirbaria Burital GPS    2    179
+12    BOG-012    Bogura    Gabtali    Sukhan Pukur    Nij Kakra    Kajlapara    24.92393    89.48825    91110031114    53 No. Kajlapara GPS    1    180
+13    BOG-013    Bogura    Sariakandi    Fulbari    Domkandi    Char Domkandi    24.82853    89.56325    91110100508    Char Domkandi Gps    2    181
+14    BOG-014    Bogura    Sariakandi    Fulbari    Domkandi    Domkandi    24.8354    89.55377    91110100507    Domkandi Gps    2    182
+15    BOG-015    Bogura    Sariakandi    Fulbari    Fulbari    Ramnagar    24.88751    89.55468    91110100501    Ramnagar GPS    2    183
+16    BOG-016    Bogura    Sariakandi    Fulbari    Ramchandapur    Harina    24.87133    89.52934    91110100503    Harina Gps    2    184
+17    BOG-017    Bogura    Sariakandi    Kutubpur    Kutubpur    Kajla    24.82054    89.57038    91110100610    Kajla New Gps    2    185
+18    BOG-018    Bogura    Sariakandi    Kutubpur    Kutubpur    Solartair    24.80506    89.57174    91110100605    Solartair Gps    2    186
+19    BOG-019    Bogura    Sariakandi    Narchi    Banchgari    Banchgari    24.91534    89.5317    91110100402    Banchgari Gps    2    187
+20    BOG-021    Bogura    Sariakandi    Sariakandi    Dakshin Dighalkandi    Dighalkandi    24.87556    89.57592    91110100705    Dighalkandi Gps    2    188
+21    BOG-033    Bogura    Sariakandi    Kutubpur    Kutubpur    Boroikandi    24.83164    89.58284    91110100405    Boroikandi GPS    2    189
+22    BOG-022    Bogura    Dhunat    Chikashi    Chikashi Mohonpur    Char Chikashi    24°43'57.23"    89°34'34.95"    91110050207    Char Chikashi GPS    1    190
+23    BOG-023    Bogura    Dhunat    Chikashi    Chikashi Mohonpur    Sonargaon    24°43'33.56"    89°34'31.68"    99110050318    Sonargaon GPS    2    191
+24    BOG-024    Bogura    Dhunat    Dhunat    Dhunat    Bharanshahi    24°41'00.33"    89°32'14.82"    91110050505    Bharonshahi Model GPS    2    192
+25    BOG-025    Bogura    Dhunat    Dhunat    Belkuchi    Belkuchi    24°39'50.92"    89°32'24.89"    91110050501    Belkuchi GPS    2    193
+26    BOG-026    Bogura    Dhunat    Dhunat    Chalapara    Chalapara    24°39'49.78"    89°31'31.28"    91110050503    Chala Para GPS    2    194
+27    BOG-027    Bogura    Sonatala    Jorgacha    Boyra    Boyra    24°57'32.10"    89°31'34.90"    91110121306    Boyra GPS    2    195
+28    BOG-028    Bogura    Sonatala    Jorgacha    Uttar Jorgacha    Gurabhanga    24°58'27.58"    89°31'07.44"    91110121305    Guravbhanga GPS    2    196
+29    BOG-029    Bogura    Sonatala    Pakulla    Pakulla    Pakulla    24°59'06.06"    89°33'25.93"    91110121303    Pakulla GPS    2    197
+30    BOG-030    Bogura    Sonatala    Pakulla    Padmapara    Padmapara    24°59'20.48"    89°32'19.07"    91110121603    Padma Para GPS    2    198
+31    BOG-031    Bogura    Sonatala    Jorgacha    Noudaboga    Karanja    24°56'21.20"    89°31'17.02"    91110121308    Karamja GPS    2    199
+32    BOG-032    Bogura    Sonatala    Digdair    Pathanpara    Patahanpara    24°59'45.15"    89°26'44.40"    91110121208    Pathanpara GPS    2    200
+1    SIR-001    Sirajganj    Belkuchi    Belkuchi Sadar    Belkuchi    Belkuchi    24.323304    89.731283    99115069022    Belkuchi GPS    2    201
+2    SIR-002    Sirajganj    Belkuchi    Rajapur    Bagbhaora    Bagbhaora    24.354468    89.735920    91115061584    Bagbhaora GPS    1    202
+3    SIR-003    Sirajganj    Kazipur    Char Girish    Char Nati Para    Char Nati Para    24.674381    89.723333    99115020803    7 No. Char Nati Para GPS    2    203
+4    SIR-005    Sirajganj    Kazipur    Mansur Nagar    Maznabari    Purba Maznabari    24.751097    89.761144    91115021007    100 No. Bowramari GPS    2    204
+5    SIR-007    Sirajganj    Kazipur    Tekani    Konabari    Konabari    24.609008    89.755639    99115029002    110 NO. Konabari-02 GPS    2    205
+6    SIR-008    Sirajganj    Shahjadpur    Jalalpur    Mulkandi    Chowbaria    24.189687    89.674524    99115081401    Chowbariya Tokpara GPS    1    206
+7    SIR-009    Sirajganj    Shahjadpur    Kayempur    Bri-Angaru    Bree Angaru    24.188963    89.534618    91115080112    29 No. Angaru GPS    1    207
+8    SIR-010    Sirajganj    Sirajganj Sadar    Kalia Haripur    Chhatiantali    Chhatiantali    24.405853    89.716461    91115090913    Chhatiantali GPS    2    208
+9    SIR-012    Sirajganj    Tarash    Baruhas    Palashi    Palashi    24.479378    89.332751    99115050205    106 No. Palashi GPS    2    209
+10    SIR-013    Sirajganj    Tarash    Magura Binod    Dobila    Dobila    24.377500    89.369167    91115050502    Dobila Debipur GPS    1    210
+11    SIR-014    Sirajganj    Tarash    Naogaon    Bhaiat    Bhaiat    24.396102    89.406050    99115050301    63 No. Bhaiat GPS    2    211
+12    SIR-015    Sirajganj    Tarash    Saguna    Dhap Tentulia    Dhap Tentulia    24.428740    89.360484    91115050404    Dhap Tentulia GPS    1    212
+13    SIR-017    Sirajganj    Ullah Para    Bangala    Madhukola    Madhukola    24.350364    89.445078    91115010903    42 No. Madhukola GPS    2    213
+14    SIR-018    Sirajganj    Ullah Para    Bangala    Rahimpur    Rahimpur    24.343333    89.468889    91115010905    Rahimpur GPS    2    214
+15    SIR-019    Sirajganj    Ullah Para    Bara Pangashi    Hawra    Hawra    24.301650    89.487042    91115010103    Hawra GPS    1    215
+16    SIR-020    Sirajganj    Ullah Para    Mohanpur    Konabari    Konabari    24.243274    89.499061    99115019011    11. No. Konabari GPS    1    216
+17    SIR-021    Sirajganj    Ullah Para    Salap    Naokair    Naokair    24.241485    89.606570    91115010412    108 No. K R Naokair GPS    2    217
+18    SIR-029    Sirajganj    Kazipur    Kazipur    Gandhail    Paschim Dublai    24.621470    89.641857    9115020310    29 No. Paschim Dublai GPS    2    218
+19    SIR-030    Sirajganj    Kazipur    Maijbari    Kunkunia    Kunkunia    24.621470    89.641857    91115020807    71 no Salavora GPS    2    219
+20    SIR-031    Sirajganj    Sirajganj Sadar    Khoksabari    Naodatelkupi    Uttar Chandrakona    24.478000    89.677    91115091006    75 No. Naoda Telkupi GPS    1    220
+21    SIR-032    Sirajganj    Tarash    Baruhas    Penguari    Penguari    24.476000    89.35    91115050806    13 No.Penguari GPS    2    221
+22    SIR-033    Sirajganj    Ullah Para    Mohanpur    Paschim Bankirat    Paschim Bankirat    24.240909    89.470053    99115010204    125 No.Paschim Bankirat GPS    2    222
+23    SIR-023    Sirajganj    Chauhali    Khas Pukuria    Charkodalia    Charkodalia Paschim para    24.11144,     89.80377    115049028    88 No. Paschim Charkodalia GPS    1    223
+24    SIR-024    Sirajganj    Chauhali    Khas Kaulia    Khas Kaulia    Khas kaulia purbo para    24.130463,     89.804277    115049015    75 No. Khashkaulia Purbopara GPS    2    224
+25    SIR-025    Sirajganj    Chauhali    Khas Pukuria    Khas Pukuria    Khas Pukuria    24.10954,     89.8102    91115040914    32 No. Pukhuria Kodalia GPS    2    225
+26    SIR-026    Sirajganj    Chauhali    Ghorjan    Hat Ghorjan    Hat Ghorjan    24.47145    89.70321    91115040306    19 No. Hat Ghorjan GPS    2    226
+27    SIR-027    Sirajganj    Chauhali    Sodia    Char Boalkandi    Char Boalkandi    24.12109    89.79655    91115040111    Char Boalkandi GPS    2    227
+28    SIR-028    Sirajganj    Chauhali    Khas Pukuria    Khas Pukuria    Khashpukuria Uttar para    24.10304    89.79326    115049034    94 No Khashpukuria Uttorpara GPS    1    228
+1    PAB-001    Pabna    Bera    Nutan Bharenga    Bagh Char    Nutan Bharenga    23.988501    89.637332    91116050102    5 No. Nutan Bharenga GPS    1    229
+2    PAB-002    Pabna    Bera    Ruppur    Bhabanipur    Bhabanipur    23.886814    89.627894    91116050304    36 No. Bhabanipur GPS    2    230
+3    PAB-003    Pabna    Bhangura    Khan Marich    Gobindapur    Gobindapur    24.279701    89.414925    91116020501    Gobindapur GPS    1    231
+4    PAB-004    Pabna    Bhangura    Khan Marich    Paramanandapur    Paramanandapur    24.279233    89.408669    99116020402    Paramanandapur GPS    2    232
+5    PAB-005    Pabna    Chatmohar    Chhaikhola    Baradanagar    Bono Malinagar    24.277757    89.332215    91116090410    33 No. Banamali Nagar GPS    2    233
+6    PAB-006    Pabna    Chatmohar    Chhaikhola    Katenga    Katenga    24.292523    89.312521    91116090403    26 No. Katenga GPS    2    234
+7    PAB-008    Pabna    Chatmohar    Handial    Handial    Handial    24.317421    89.352004    91116090101    1 No. Handial GPS    2    235
+8    PAB-010    Pabna    Sujanagar    Ahammedpur    Sonatala    Sonatala    23.950675    89.559945    91116010904    82 No. Sonatala GPS    1    236
+9    PAB-011    Pabna    Sujanagar    Bhayana    Mathurapur    Mathurapur    23.940387    89.422962    91116010904    43 No. Mathuranagar GPS    2    237
+10    PAB-012    Pabna    Sujanagar    Bhayna    Uttar Durgapur    Durgapur    23.919250    89.460029    91116010209    62 No. Durgapur GPS    2    238
+11    PAB-013    Pabna    Sujanagar    Dulai    Bara Jorpukuria    Jorpukuria    23.948937    89.491467    91116011005    4 No. Jorpukuria GPS    2    239
+12    PAB-014    Pabna    Sujanagar    Dulai    Dulai    Char Dulai    23.928899    89.522885    99116010502    108 No. Char Dulai Girls GPS    2    240
+13    PAB-015    Pabna    Sujanagar    Hatkhali    Solakura    Solakura    23.863301    89.554257    91116010501    29 No. Solakura GPS    1    241
+14    PAB-016    Pabna    Sujanagar    Manikhat    Daspara    Daspara    23.889579    89.483216    91116010410    69 No. Mominpara GPS    1    242
+15    PAB-017    Pabna    Sujanagar    Nazirganj    Narayanpur    Narayanpur    23.840535    89.544715    99116010805    96 No. Narayanpur GPS    2    243
+16    PAB-018    Pabna    Sujanagar    Raninagar    Raninagar    Uttar Raninagar    23.907771    89.567829    91116010806    75 No. Uttar Raninagar GPS    2    244
+17    PAB-019    Pabna    Sujanagar    Tantibanda    Ghoradaha    Ghoradaha    23.956042    89.473105    91116010101    8 No. Ghoradoho GPS    1    245
+18    PAB-020    Pabna    Sujanagar    Tantibanda    Kumar Dulia    Kumar Dulia    23.962365    89.426815    99116010101    99 No. Kumar Dulia GPS    2    246
+19    PAB-021    Pabna    Sujanagar    Tantibanda    Madhupur    Madhupur    23.951115    89.439853    91116010102    45 No. Madhupur GPS    2    247
+20    PAB-022    Pabna    Sujanagar    Tantibanda    Tantibanda    Tantibanda    23.969920    89.418008    91116010104    54 No. Tatibanda GPS    2    248
+21    PAB-023    Pabna    Bhangura    Dilpashar    Hat-udhunia    Hat-udhunia    24.265259    89.451347    91116020405    36 No. Hat Udhunia GPS    2    249
+22    PAB-024    Pabna    Sujanagar    Raninagar    Hironondi    Baghulpur    23.886174    89.586312    91116010801    16 No. Baghulpur GPS    1    250
+1    RAJ-001    Rajbari    Baliakandi    Baharpur    Parkul Gohailbari    Khordha Ramdee    23.652781    89.573280    91313030306    22 No. Khordaramdia GPS    1    251
+2    RAJ-002    Rajbari    Baliakandi    Baliakandi    Back Char    Back Char    23.625497    89.527562    91313030107    7 No. Back Char GPS    1    252
+3    RAJ-004    Rajbari    Baliakandi    Jangal    Bahar Sadhukhali    Akshukna    23.578855    89.529100    91313030605    46 No. Akshuana GPS    2    253
+4    RAJ-005    Rajbari    Baliakandi    Jangal    Bannytali    Bannytali    23.610682    89.506516    99313021101    Bannytali GPS    1    254
+5    RAJ-006    Rajbari    Baliakandi    Jangal    Potra    Potra    23.603889    89.491944    91313030606    Potra GPS    2    255
+6    RAJ-007    Rajbari    Goalanda    Chhota Bhakla    Char Baliakandi    Char Baliakandi    23.722222    89.741111    91313040204    Char Baliakandi GPS    2    256
+7    RAJ-009    Rajbari    Goalanda    Daulatdia    Dakshin Daulatdia    Jadu Matbar Para    23.740132    89.772868    91313040301    10 No. Jadu Matbar Para GPS    1    257
+8    RAJ-010    Rajbari    Goalanda    Daulatdia    Uttar Daulatdia    Hosen Mondol  Para    23.758879    89.777911    99313049201    51 No. K K S Shishu GPS    2    258
+9    RAJ-011    Rajbari    Goalanda    Daulatdia    Uttar Daulatdia    Uttar Daulatdia    23.751842    89.760160    91313040306    24 No. Uttar Daulatdia GPS    1    259
+10    RAJ-012    Rajbari    Goalanda    Daulatdia    Uttar Daulatdia    Uttar Daulatdia Jakil Sarderpara    23.745980    89.786505    91313040307    29 No. Jalil Sardar Para GPS    2    260
+11    RAJ-013    Rajbari    Goalanda    Debagram    Tenapacha    Tenapacha    23.749989    89.755926    91313040212    Tenapacha kazi Monakka begum Gps    2    261
+12    RAJ-014    Rajbari    Kalukhali    Ratandia    Ratandia    Ratandia    23.766111    89.488056    91313021306    1 No. Rantandia Model GPS    1    262
+13    RAJ-015    Rajbari    Kalukhali    Ratandia    Haroa Rupsha    Rupsa    23.769359    89.515373    91313021307    6 No. Haroa Rupsha GPS    2    263
+14    RAJ-016    Rajbari    Pangsha    Bahadurpur    Meghna    Bilgozaria    23.867147    89.369137    99313011205    63 No. Bilgajaria GPS    2    264
+15    RAJ-017    Rajbari    Pangsha    Habaspur    Habaspur    Habaspur    23.828333    89.429722    99313029011    93 No. Habaspur Uttar Para GPS    2    265
+16    RAJ-018    Rajbari    Pangsha    Maurat    Bara Chaubaria    Chaubaria    23.734373    89.431243    91313021204    50 No. Chaubaria GPS    2    266
+17    RAJ-019    Rajbari    Pangsha    Sarisha    Sarisha    Baghar Char    23.747658    89.359591    99313021107    83 No. Bagharchar GPS    2    267
+18    RAJ-020    Rajbari    Rajbari Sadar    Dadshi    Kamalpur    Kamalpur    23.738962    89.686986    99313030403    92 No. Kamalapur GPS    1    268
+19    RAJ-021    Rajbari    Rajbari Sadar    Dadshi    Singa    Singa    23.733439    89.676751    91313010603    11 No. Singa GPS    2    269
+20    RAJ-026    Rajbari    Pangsha    Pangsha Pourosoba 9 No. Ward     Kultia    Kultia    23.77444    89.40571    91313021682    121 No Kultia GPS    2    270
+21    RAJ-027    Rajbari    Goalanda    Goalondo Pourosoba 3 No. Ward    Uttar Ujanchar    Nilushekerpara    23.72685    89.75286    91313040102    Ujanchar Model GPS    2    271
+1    RAJ-022    Rajbari    Kalukhali    Ratandia    Paschim Haora    Paschim Haora    23.7829    89.5026    91313021302    4 No. Horinbaria GPS    2    272
+2    RAJ-023    Rajbari    Kalukhali    Kaliakapur    Para Belgachi    Para Belgachi    23.80214    89.46755    99313011602    51 No. Para Belgachi Mofiz uddin GPS    2    273
+3    RAJ-024    Rajbari    Kalukhali    Kalikapur    Kalikapur    Kalikapur    23.79241    89.47066    91313020303    10 No. Kalukhali GPS    2    274
+4    RAJ-025    Rajbari    Kalukhali    Kaliakapur    Satota    Satota    23.8008191    89.4589639    99313059203    Yakub Hossain Mollah GPS    1    275
+1    GOP-001    Gopalganj    Gopalganj Sadar    Baultali    Krishnapur    Krishnapur    23.095720    89.899010    91317031306    63 No. Krishnapur GPS    1    276
+2    GOP-002    Gopalganj    Gopalganj Sadar    Borasi    Borasi    Bhennabari    22.971545    89.841878    99317032109    173 No. Purbo Vennabari GPS    1    277
+3    GOP-003    Gopalganj    Gopalganj Sadar    Borasi    Tegharia    Sanakur    22.981946    89.819958    91317031904    112 No. Sonakur Balika GPS    1    278
+4    GOP-004    Gopalganj    Gopalganj Sadar    Chandra Dighalia    Bhuiya Para    Chandra Dighalia    23.063214    89.775899    91317030402    14 No. Chandra Digholia Bhuiya Para GPS    2    279
+5    GOP-007    Gopalganj    Gopalganj Sadar    Gobra    Ghona Para    Ghona Para    22.947744    89.827404    91317032003    115 No. Cb Ghonapara GPS    2    280
+6    GOP-008    Gopalganj    Gopalganj Sadar    Gopinathpur    Bara Gopinathpur    Gopinathpur    23.127005    89.767519    91317030305    15 No. Uttar Gopinathpur GPS    1    281
+7    GOP-009    Gopalganj    Gopalganj Sadar    Gopinathpur    Bara Gopinathpur    Gopinathpur Shorifpara    23.111800    89.768636    91317030301    18 No. Gopinathpur Shorifpara GPS    2    282
+8    GOP-010    Gopalganj    Gopalganj Sadar    Gopinathpur    Mary Gopinathpur    Charpara    23.101559    89.769530    91317031590    Gopinathpur Charpara GPS    2    283
+9    GOP-011    Gopalganj    Gopalganj Sadar    Latifpur    Ghoser Char    Ghoser Char    23.017187    89.810421    91317030803    39 No. Ghosher Char GPS    2    284
+10    GOP-012    Gopalganj    Gopalganj Sadar    Majhigati    Bhabanipur    Bhabanipur    23.023056    89.883889    91317031803    89 No. Bhobanipur GPS    1    285
+11    GOP-013    Gopalganj    Gopalganj Sadar    Majhigati    Dalina    Dalina    23.036106    89.871030    91317031801    90 No. Dalnia GPS    2    286
+12    GOP-014    Gopalganj    Gopalganj Sadar    Paikkandi    Paikkandi    Pukhuriya    23.023322    89.765678    91317030506    22 No. Pukhoria GPS    1    287
+13    GOP-015    Gopalganj    Gopalganj Sadar    Paikkandi    Sonasur    Paikkandi    23.048238    89.787218    91317030504    24 No. Sonasur GPS    2    288
+14    GOP-016    Gopalganj    Gopalganj Sadar    Sahapur    Bara Domrasur    Boeragitol    23.109704    89.942577    91317031206    60 No. Boeragitol GPS    2    289
+15    GOP-017    Gopalganj    Gopalganj Sadar    Sahapur    Bara Domrasur    Dighirpar    23.112254    89.963503    91317031589    224 No. Jotindra Putul GPS    1    290
+16    GOP-018    Gopalganj    Gopalganj Sadar    Suktail    Paikerdanga    Paikerdanga    23.109257    89.743589    91317030202    7 No. Paiker Danga GPS    2    291
+17    GOP-019    Gopalganj    Gopalganj Sadar    Suktail    Paikerdanga    Suchidanga    23.097693    89.754120    99317031201    169 No. Suchidanga GPS    1    292
+18    GOP-020    Gopalganj    Kashiani    Hatiara    Hatiara    Hatiara    23.168296    89.887184    91317020504    94 No. Hatiara GPS    2    293
+19    GOP-021    Gopalganj    Kashiani    Orakandi    Maijkandi    Maijkandi    23.193581    89.826766    99317010903    123 No. Maizkandi GPS    2    294
+20    GOP-022    Gopalganj    Kashiani    Orakandi    Orakandi    Orakandi    23.180979    89.798336    99317011201    120 No. Orakandi Poschimpara GPS    1    295
+21    GOP-023    Gopalganj    Kashiani    Rajpat    Natgram    Natgram    23.160346    89.848228    99317010221    132 No. Natgram GPS    2    296
+22    GOP-024    Gopalganj    Kashiani    Singa    Miajirkandi    Singa    23.143966    89.889605    91317020806    105 No. Singa High School Songlogno GPS    2    297
+23    GOP-025    Gopalganj    Kotalipara    Amtali    Sonatia    Sonatia    22.962838    90.013520    99317020301    111 No. Sontia GPS    1    298
+24    GOP-026    Gopalganj    Kotalipara    Hiran    Mounshipara    Madhya Hiron Munsipara    22.990443    89.960463    99317020121    108 No. Moddho Hiron Munshipara GPS    1    299
+25    GOP-027    Gopalganj    Kotalipara    Kalabari    Bishnupur    Shimulbari    23.071867    90.019801    91317011001    69 No. Shimulbari GPS    1    300
+26    GOP-028    Gopalganj    Kotalipara    Kalabari    Chak Pukuria    Chak Pukuria    23.092458    89.982715    91317011004    72 No. Noluya Chak Pukuria GPS    2    301
+27    GOP-029    Gopalganj    Kotalipara    Kalabari    Kadambari    Kadambari    23.076713    90.008954    99317020404    143 No. Deshi Kodombari Jogodish Chandra GPS    2    302
+28    GOP-030    Gopalganj    Kotalipara    Kandi    Dhara Basail    Dhara Basail    22.927241    89.998261    91317010609    40 No. Dhara Bashail GPS    2    303
+29    GOP-031    Gopalganj    Kotalipara    Kandi    Kandi    Kandi    22.926657    90.021112    91317010601    32 No. Poschim Kandi GPS    2    304
+30    GOP-032    Gopalganj    Kotalipara    Kandi    Talpukuria    Macartara    22.902875    90.002848    91317010603    34 No. Machartara GPS    2    305
+31    GOP-033    Gopalganj    Kotalipara    Kandi    Tarakandar    Tarakandar    22.945278    89.993611    91317010602    33 No. Tarakandor GPS    1    306
+32    GOP-034    Gopalganj    Kotalipara    Kushla    Charkhali    Charkhali    23.029860    89.992172    99317020502    115 No. Dokkhin Chourokhuli GPS    1    307
+33    GOP-035    Gopalganj    Kotalipara    Kushla    Jamula    Jamula    23.028536    89.982115    91317011102    91 No. Jamila GPS    2    308
+34    GOP-036    Gopalganj    Kotalipara    Pinjuri    Bahaltali    Bahaltali    22.949586    89.962440    91317011206    83 No. Boholtoli GPS    2    309
+35    GOP-037    Gopalganj    Kotalipara    Radhaganj    Batbari    Batbaria    23.030880    90.051964    99317010225    105 No. Bhutaria GPS    2    310
+36    GOP-038    Gopalganj    Kotalipara    Ramshil    Rajapur    Rajapur    22.993004    90.086386    91317010404    21 No. Rajapur GPS    2    311
+37    GOP-039    Gopalganj    Kotalipara    Ramshil    Ramshil  Musuria      Musuria     23.014722    90.102222    91317010405    22 No. Shoulaho Musuria GPS    2    312
+38    GOP-040    Gopalganj    Kotalipara    Suagram     Dumaria     Dumaria    22.954312    90.009528    91317010102    100 No. Dumaria Sonatia GPS    2    313
+39    GOP-041    Gopalganj    Kotalipara    Suagram    Narayankhana    Narayankhana    22.945989    90.056837    91317010103    101 No. Narayon Khana GPS    2    314
+40    GOP-042    Gopalganj    Muksudpur    Bahugram    Bahugram    Bahugram    23.243041    89.872861    91317050501    25 No. Bohugram GPS    2    315
+41    GOP-043    Gopalganj    Muksudpur    Bahugram    Balnarayan    Balnarayan    23.234427    89.848263    99317059003    134 No. Bolnarayon GPS    1    316
+42    GOP-044    Gopalganj    Muksudpur    Bahugram    Dublasur    Dublasur    23.246084    89.862170    91317050502    26 No. Durbasur GPS    2    317
+43    GOP-045    Gopalganj    Muksudpur    Bahugram    Garalgati    Tarail    23.223028    89.851563    91317050506    30 No. Tarail GPS    2    318
+44    GOP-047    Gopalganj    Muksudpur    Batikamari    Batikamari    Batikamari    23.314963    89.951163    91317050901    53 No. Batikamari GPS    1    319
+45    GOP-048    Gopalganj    Muksudpur    Batikamari    Kahaldia    Kahaldia    23.331400    89.968400    91317050904    56 No. Koholdia GPS    2    320
+46    GOP-049    Gopalganj    Muksudpur    Bhabrasur    Baman Barara    Bamonpara    23.273673    89.896399    91317050704    44 No. Bamonpara GPS    2    321
+47    GOP-050    Gopalganj    Muksudpur    Bhabrasur    Kalia    Kalia    23.297123    89.890139    99317059034    174 No. Kolia GPS    1    322
+48    GOP-051    Gopalganj    Muksudpur    Dignagar    Phatepatti    Phatepatti    23.321422    90.007921    91317051503    103 No. Phatepatti GPS    2    323
+49    GOP-052    Gopalganj    Muksudpur    Gohala    Gohala    Purba Nowkhanda    23.255191    89.963247    91317051602    112 No. Purba Nowkhanda GPS    2    324
+50    GOP-053    Gopalganj    Muksudpur    Jalirpar    Kaligram    Fulkumary    23.190278    89.972778    91317050306    100 No. Fulkumary GPS    2    325
+51    GOP-054    Gopalganj    Muksudpur    Kasalia    Bamangati    Bamangati    23.242690    89.910722    91317051204    81 No. Bamongati GPS    2    326
+52    GOP-055    Gopalganj    Muksudpur    Kasalia    Betgram    Betgram    23.222732    89.923855    91317051209    86 No. Uttar Bedgram GPS    2    327
+53    GOP-056    Gopalganj    Muksudpur    Kasalia    Bil Chintapur    Nischintapur    23.236832    89.919409    91317051207    84 No. Nischintapur GPS    2    328
+54    GOP-057    Gopalganj    Muksudpur    Kasalia    Gunahar    Gunahar    23.249060    89.941839    91317051206    83 No. Gunahar GPS    2    329
+55    GOP-058    Gopalganj    Muksudpur    Khandarpar    Kendua    Kendua    23.278955    89.858801    99317059032    172 No. Kendua GPS    1    330
+56    GOP-059    Gopalganj    Muksudpur    Maharajpur    Khalisakandi    Narayanpur    23.334650    89.901774    91317050802    49 No. Khalisakandi GPS    1    331
+57    GOP-060    Gopalganj    Muksudpur    Nanikshir    Banagram    Banagram    23.229659    89.970187    91317051403    92 No. Bonogram GPS    2    332
+58    GOP-061    Gopalganj    Muksudpur    Raghdi    Raghdi    Domrakandi    23.263858    90.024063    91317051704    122 No. Domrakandi GPS    2    333
+59    GOP-062    Gopalganj    Muksudpur    Ujani    Basudebpur    Bannyahati    23.208780    89.909956    91317051109    74 No. Bannyahati GPS    2    334
+60    GOP-063    Gopalganj    Muksudpur    Ujani    Patkelbari    Patkelbari    23.203328    89.907717    99317059021    161 No. Patkelbari GPS    2    335
+61    GOP-064    Gopalganj    Muksudpur    Ujani    Patkelbari    Patkelbari    23.200736    89.913258    91317051111    76 No. Patikelbari GPS    1    336
+62    GOP-066    Gopalganj    Tungipara    Dumuria    Chhota Dumuria    Dumuria    22.893124    89.940145    91317040412    35 No. Dumuria GPS    2    337
+63    GOP-067    Gopalganj    Tungipara    Gopalpur    Bara Singar para    Mitra Danga    22.954167    89.918056    91317040108    8 No. Mitra Danga GPS    2    338
+1    MAD-002    Madaripur    Kalkini    Baligram    Madhya Dhulgram    Madhya Dhulgram    23.121484    90.181836    91315011302    110 No. Dhulgram GPS    1    339
+2    MAD-003    Madaripur    Kalkini    Banshgari    Uttar Urar Char    Uttar Urar Char    23.113706    90.341162    91315010906    60 No. Kadamtali GPS    2    340
+3    MAD-005    Madaripur    Kalkini    Char Daulat Khan    Char Fatebahadurpur    Char Fatebahadurpur    23.042397    90.264143    91315011002    50 No. Char Fatehbahadur GPS    2    341
+4    MAD-006    Madaripur    Kalkini    Dasar    Dasar    Dasar    23.075522    90.154271    91315011410    34 No. Dasar GPS    2    342
+5    MAD-007    Madaripur    Kalkini    Enayetnagar    Dari Char Lakshmipur    Dari Char Lakshmipur    23.089500    90.264998    91315011405    31 No. Darichar Lakshmipur GPS    2    343
+6    MAD-009    Madaripur    Kalkini    Kayaria    Bara Char Kayaria    Bara Char Kayaria    22.990519    90.274057    91315010804    76 No. Kayaria Board GPS    1    344
+7    MAD-010    Madaripur    Kalkini    Purba Enayetnagar    Maharaddir Char    Maharaddir Char    23.092809    90.304404    91315011402    84 No. Maharaddirchar GPS    2    345
+8    MAD-011    Madaripur    Kalkini    Ramjanpur    Dakshin Char Ramjanpur    Dakshin Char Ramjanpur    22.983164    90.251703    91315010606    68 No. Dakshin Ramjanpur GPS    2    346
+9    MAD-012    Madaripur    Kalkini    Ramjanpur    Uttar Char Ramjanpur    Uttar Ramjanpur    23.009152    90.253648    91315010612    66 No. Uttar Ramjanpur GPS    2    347
+10    MAD-013    Madaripur    Kalkini    Ramjanpur    Uttar Charairkandi    Uttar Charairkandi    22.986949    90.231318    91315010605    69 No. Uttar Char Airkandi GPS    2    348
+11    MAD-014    Madaripur    Kalkini    Shikar Mangal    Bhabanipur    Bhabanipur    23.070610    90.285729    91315010703    45 No. Bhabanipur GPS    2    349
+12    MAD-016    Madaripur    Madaripur Sadar    Khoajpur    Madhya Chak    Madhya Chak    23.175597    90.249322    99315039218    176 No. Madhya Chak GPS    2    350
+13    MAD-019    Madaripur    Madaripur Sadar    Kunia    Kendua    Khatpara    23.214990    90.120726    91315031608    122 No. Kendua Khatpara GPS    2    351
+14    MAD-020    Madaripur    Madaripur Sadar    Mustafapur    Jayair    Ambari    23.144083    90.131052    99315031606    141 No. Ambari GPS    2    352
+15    MAD-021    Madaripur    Rajoir    Badar Pasha    Gandhabardi    Pathan Kandi    23.227248    90.071165    99315040406    110 No. Pathan Kandi GPS    2    353
+16    MAD-022    Madaripur    Rajoir    Bajitpur    Mollahdi    Mollahdi    23.167655    90.098124    99315041001    96 No. Mollahdi Bajitpur GPS    2    354
+17    MAD-024    Madaripur    Rajoir    Isibpur    Sona Para    Sonapara    23.231378    90.114956    99315040605    107 No. Sona Para GPS    2    355
+18    MAD-025    Madaripur    Rajoir    Kabirajpur    Dakshin Chand Patti    Dakshin Chand Patti    23.293400    90.055181    99315030407    90 No. Dakshin Chand Patti GPS    2    356
+19    MAD-026    Madaripur    Rajoir    Kabirajpur    Solpur    Sholpur    23.286304    90.066698    91315040302    17 No. Solpur GPS    2    357
+20    MAD-027    Madaripur    Rajoir    Kabirajpur    Sreekrishnadi    Sreekrishnadi    23.298545    90.078324    91315040301    16 No. Sreekrishnadi GPS    2    358
+21    MAD-028    Madaripur    Rajoir    Kadambari    Kadambari    Dighir Par    23.142803    89.969145    91315041012    80 No. Dighir Par GPS    2    359
+22    MAD-030    Madaripur    Rajoir    Paik Para    Narerkanda    Narerkanda    23.331056    90.045456    99315031811    91 No. Narer Kanda GPS    2    360
+23    MAD-031    Madaripur    Shib Char    Banshkandi    Sankir Char    Sankir Char    23.265339    90.174767    99315029022    146 No. Mochhamat Anowara Begum GPS    1    361
+24    MAD-032    Madaripur    Shib Char    Bayratala    Chhota Bayratala    Chhota Bayratala    23.303251    90.152099    99315029024    148 No. Chhota Bayeratala A.M.H GPS    1    362
+25    MAD-033    Madaripur    Shib Char    Bayratala    Sarkarer Char    Lopto Sarkarer Char    23.289379    90.135573    99315029020    144 No. Lapta Sarkarerchar Jhaukandi GPS    2    363
+26    MAD-034    Madaripur    Shib Char    Bhadrasan    Bhadrasan    Sorder Kandi    23.296646    90.204044    91315021004    79 No. Bhandarikandi GPS    1    364
+27    MAD-035    Madaripur    Shib Char    Bhadrasan    Bhandarikandi    Bhandarikandi    23.319626    90.236640    99315029019    143 No.Bhadrasan Sarderkandi GPS    2    365
+28    MAD-036    Madaripur    Shib Char    Bhadrasan    Jadupur    Bhadroason Madbor Kandi     23.318611    90.223611    99315029016    140 No. Bhadroason Madbor Kandi GPS    1    366
+29    MAD-037    Madaripur    Shib Char    Bhadrasan    Jadupur    Crockchar Para    23.295391    90.231229    91315020904    16 No. Crokchar Bishai Dhani Kandi GPS    2    367
+30    MAD-039    Madaripur    Shib Char    Bhandarikandi    Char Bhadrasan    Dokhin Crockchar    23.282675    90.223948    91315021909    175 No. Altaf Hosen Memorial GPS    2    368
+31    MAD-040    Madaripur    Shib Char    Datta Para    Bachamara    Bachamara    23.373840    90.103607    91315020309    112 No. Bachamara Najma GPS    1    369
+32    MAD-045    Madaripur    Shib Char    Kutubpur    Bara Keshabpur    Bara Keshabpur Baborail    23.386047    90.204823    99315029202    176 No. Bara Keshabpur Babar Ail Matborerkandi GPS    2    370
+33    MAD-046    Madaripur    Shib Char    Kutubpur    Kutubpur    Kutubpur    23.388056    90.241389    99315021704    45 No. Kutubpur GPS    2    371
+34    MAD-047    Madaripur    Shib Char    Kutubpur    Kutubpur    Shamsuddin Moulbi Kandi    23.387276    90.223993    91315021701    78 No. Kutubpur Hat GPS    1    372
+35    MAD-049    Madaripur    Shib Char    Nilakhi    Bara Gosaidia    Char Kamarkandi    23.280737    90.126078    99315029015    139 No. Amjadia GPS    1    373
+36    MAD-050    Madaripur    Shib Char    Nilakhi    Chota Gosaidia    Char Kamarkandi    23.298295    90.129024    91315020805    21 No. Char Kamarkandi    1    374
+37    MAD-051    Madaripur    Shib Char    Panch Char    Bara Dowali    Keranibat    23.379368    90.170849    91315020506    36 No.Keranibat GPS    1    375
+38    MAD-052    Madaripur    Shib Char    Shibchar    Chhota Chowdhuryr Bil    Char Samail    23.343508    90.141769    99315040302    122 No. Chhota Chowdhuryr Bil GPS    1    376
+39    MAD-056    Madaripur    Shib Char    Umedpur    Purba Kachhikata    Kachhikata    23.335392    90.184352    91315021002    10 No. Purba Kachhikata GPS    1    377
+40    MAD-057    Madaripur    Shib Char    Umedpur    Umedpur    Degreechar    23.336532    90.208587    91315020212    14 No. Degreechar GPS    1    378
+1    HAB-001    Habiganj    Ajmiriganj    Badalpur    Shanka Mahal    Purba Pitura Kandi    24.594747    91.287678    91603050203    Purba Pituar Kandi GPS    2    379
+2    HAB-002    Habiganj    Ajmiriganj    Jalsuka    Patail Para     Patail Para     24.562500    91.272222    91603050303    Patail Para GPS    1    380
+3    HAB-003    Habiganj    Ajmiriganj    Kakaiseo    Alipur    Mahtabpur    24.476848    91.190544    91603050408    Mahtabpur GPS    1    381
+4    HAB-004    Habiganj    Ajmiriganj    Kakailseo    Kamalpur    Kamalpur Charhati    24.486563    91.160091    91603051581    Kamalpur Charhati Ayet Ali GPS    1    382
+5    HAB-005    Habiganj    Ajmiriganj    Shibpasha    Paschimbagh    Paschimbagh    24.506944    91.310833    99603050501    Chowdhury Hamdumia GPS    2    383
+6    HAB-006    Habiganj    Baniachong    Makrampur    Daulatpur    Dakshin Shangor    24.386159    91.318671    91603041206    87 No.Dakshin Sangar GPS    2    384
+7    HAB-007    Habiganj    Baniachong    Makrampur    Sahapur    Sahapur    24.390312    91.350714    91603041204    85 No. Shahapur GPS    2    385
+8    HAB-008    Habiganj    Baniachong    Mandari    Noagoan Bade    Sunamgonj    24.390312    91.350714    91603041302    Sunampur GPS    2    386
+9    HAB-009    Habiganj    Baniachong    Pukhra    Kabirpur    Kabirpur    24.450000    91.404167    91603040913    74 No. Kabirpur GPS    2    387
+10    HAB-010    Habiganj    Baniachong    Subidpur    Alampur Bade    Alampur    24.402753    91.420352    99603041002    139 No. Alampur GPS    2    388
+11    HAB-011    Habiganj    Baniachong    Subidpur    Subidpur    Subidpur    24.428556    91.395528    99603041001    138 No. Subidpur GPS    2    389
+12    HAB-012    Habiganj    Habiganj Sadar    Lukhra    Abdarrup (W)    Chandpur    24.386667    91.356389    91603010505    5 No. Chandpur GPS    2    390
+13    HAB-013    Habiganj    Habiganj Sadar    Lukhra    Banikandi    Banikandi    24.345833    91.351111    99603010101    102 No. Banikandi GPS    2    391
+14    HAB-014    Habiganj    Habiganj Sadar    Nizampur    Baglakhal Chak    Etoberpur    24.294488    91.439373    91603011001    65 No.Etbarpur GPS    2    392
+15    HAB-015    Habiganj    Habiganj Sadar    Nizampur    Bagmara Rajapur    Paik Para    24.314310    91.437564    91603011003    Paik Para GPS    2    393
+16    HAB-016    Habiganj    Habiganj Sadar    Nizampur    Dariapur    Sujatpur    24.304991    91.389143    99603010902    139 No. Sujatpur GPS    2    394
+17    HAB-017    Habiganj    Habiganj Sadar    Nizampur    Joynabad    Gourenger Chock    24.289145    91.429684    99603010901    Gouranger Chalk Babul GPS    2    395
+18    HAB-018    Habiganj    Habiganj Sadar    Nizampur    Sharifabad    Sharifabad    24.289097    91.423077    91603011008    68 No. Sharifabad GPS    2    396
+19    HAB-019    Habiganj    Habiganj Sadar    Raziura    Charinao    Charinao    24.321667    91.356944    91603010702    44 No. Charinao GPS    2    397
+20    HAB-020    Habiganj    Habiganj Sadar    Raziura    Santoshpur    Roypur    24.321667    91.375000    99603010603    104 No. Roypur GPS    2    398
+21    HAB-021    Habiganj    Habiganj Sadar    Tegharia    Abdullapur    Abdullapur    24.440616    91.459464    91603010405    24 No. Abdullapur GPS    2    399
+22    HAB-022    Habiganj    Habiganj Sadar    Tegharia    Tangirghat    Tangirghat    24.401260    91.457429    99603010305    97 No. Tangirghat GPS    2    400
+23    HAB-023    Habiganj    Lakhai    Bulla    Balakandi    Balakandi    24.340637    91.288804    91603030105    41 No. Balakandi GPS    2    401
+24    HAB-024    Habiganj    Sayestaganj    Brahmandura    Brahmandora    Brahmandora    24.280904    91.360715    91603010906    Brahmandora GPS    1    402
+25    HAB-025    Habiganj    Sayestaganj    Brahmandura    Keshabpur    Keshabpur    24.265556    91.354444    99603010703    Keshabpur GPS    2    403
+26    HAB-026    Habiganj    Sayestaganj    Brahmandura    Panchal    Putia    24.285941    91.372735    99603010701    4 No. Putia GPS    1    404
+27    HAB-027    Habiganj    Sayestaganj    Brahmandura    Sherpur Bade    Shibpur    24.286801    91.354893    99603011582    Sherpur Sukur Ali GPS    1    405
+1    SUN-001    Sunamganj    Bishwambarpur    Fatehpur    Dulbar Char    Dulbar Char    25.041689    91.279232    99601030108    Khodadila GPS    1    406
+2    SUN-002    Sunamganj    Bishwambarpur    Fatehpur    Songkorpur    Songrampur    25.031842    91.268803    99601030105    Songrampur GPS    1    407
+3    SUN-003    Sunamganj    Bishwambarpur    Fatehpur    Uttar Shahapur    Shahapur    25.065988    91.241671    91601030112    Shahapur GPS    1    408
+4    SUN-004    Sunamganj    Bishwambarpur    Palash    Kachigati    Padmanagar    25.097576    91.314559    91601030320    Padmanagar GPS    1    409
+5    SUN-005    Sunamganj    Bishwambarpur    Sholukabad    Ranabidya    Chalbon    25.107270    91.366403    99601030403    Chalbon GPS    1    410
+6    SUN-006    Sunamganj    Bishwambarpur    Sholukabad    Ranabidya    Jaganathpur    25.107357    91.360094    99601030404    Jagannathpur GPS    2    411
+7    SUN-007    Sunamganj    Bishwambarpur    Sholukabad    Uttar Rampur    Rampur    25.111389    91.378611    91601030403    Rampur GPS    1    412
+8    SUN-008    Sunamganj    Chhatak    Dakshin Khurma    Bhuigao    Bhuigao    24.933939    91.613457    91601041303    Bhuigao GPS    2    413
+9    SUN-009    Sunamganj    Chhatak    Dakshin Khurma    Chauka    Chauka    24.951128    91.598490    91601041306    Chouka GPS    2    414
+10    SUN-010    Sunamganj    Chhatak    Dakshin Khurma    Khurma    Khurma    24.900548    91.597018    91601041304    55 No. Khurma GPS    2    415
+11    SUN-011    Sunamganj    Chhatak    Dular Bazar    Bhanupath    Talupat    24.833696    91.644515    91601041115    111 No. Norsinghopur Talupat GPS    2    416
+12    SUN-012    Sunamganj    Chhatak    Dular Bazar    Dular Bazar    Dakshin Kurshi    24.829566    91.657247    91601041103    Sree Krishnapur Dilapur GPS    2    417
+13    SUN-013    Sunamganj    Chhatak    Dular Bazar    Dakshin Kurshi    Dakshin Kurshi    24.861086    91.592532    99601049002    Dakkhin Kurshi Purbo Para GPS    2    418
+14    SUN-015    Sunamganj    Chhatak    Uttar Khurma    Purba Alampur    Alampur    24.950125    91.660429    91601040602    Alompur GPS    2    419
+15    SUN-016    Sunamganj    Chhatak    Uttar Khurma    Seotar Para    Nadampur    24.951832    91.623737    91601040604    Nadampur GPS    2    420
+16    SUN-017    Sunamganj    Derai    Derai Sarmangal    Mahatabpur    Mahatabpur    24.779444    91.277778    99601090503    Mahatabpur GPS    2    421
+17    SUN-018    Sunamganj    Derai    Karimpur    Chandpur    Chandpur    24.790688    91.363728    91601090607    Chandrapur GPS    2    422
+18    SUN-019    Sunamganj    Derai    Kulanj    Hatiara    Radha Nagar    24.706389    91.432222    91601090808    Radhanagar GPS    2    423
+19    SUN-020    Sunamganj    Dharmapasha    Dakshin Sukhairrarajapur    Rajapur    Rajapur    24.909645    91.046081    91601070601    Rajapur GPS    2    424
+20    SUN-021    Sunamganj    Dharmapasha    Joysree    Ghirail    Gheeroli    25.005636    91.079131    99601079010    Gheeroli GPS    2    425
+21    SUN-022    Sunamganj    Dharmapasha    Paikurati    Achpur Chak    Chokiya Chapor    24.968392    91.003880    91601070110    Chokiya Chapur GPS    2    426
+22    SUN-023    Sunamganj    Dharmapasha    Paikurati    Balijuri    Balijuri    24.972836    91.022137    91601070109    Balijuri GPS    2    427
+23    SUN-024    Sunamganj    Dharmapasha    Paikurati    Lengur    Borokhala    24.985311    90.999753    91601071583    Borokhala GPS    2    428
+24    SUN-026    Sunamganj    Dharmapasha    Paikurati    Sairtali    Shahartoli    24.978048    90.963547    99601070207    Shohortoli GPS    2    429
+25    SUN-027    Sunamganj    Dowarabazar    Bangla Bazar    Gharua    Palkapon    25.097950    91.597213    99601020204    Palkapon GPS        430
+26    SUN-028    Sunamganj    Dowarabazar    Bangla Bazar    Paik Para    Paik Para    25.103620    91.606489    91601020204    Paik Para GPS        431
+27    SUN-029    Sunamganj    Dowarabazar    Bangla Bazar    Ustingergaon    Bara Khal    25.117839    91.614295    91601020203    Jahangirgao GPS        432
+28    SUN-030    Sunamganj    Dowarabazar    Lakshmipur    Baithakhai    Borokata    25.093924    91.521543    91601020117    Borokata GPS        433
+29    SUN-031    Sunamganj    Dowarabazar    Lakshmipur    Betura    Noagao    25.117686    91.504600    91601020101    Noagao GPS        434
+30    SUN-032    Sunamganj    Dowarabazar    Lakshmipur    Matgaon    Matgaon    25.139167    91.538889    91601020115    Mathgao GPS        435
+31    SUN-034    Sunamganj    Dowarabazar    Narsing Pur    Dargaon    Lastobergao    25.083595    91.611100    91601020301    Lastobergao GPS        436
+32    SUN-035    Sunamganj    Dowarabazar    Pendergaon    Panail    Himmotergaon    24.995863    91.533662    99601020604    Himmotergao GPS        437
+33    SUN-036    Sunamganj    Jagannathpur    Chilaura Haldipur    Beri    Beri    24.721434    91.474594    91601100506    Beri GPS    2    438
+34    SUN-037    Sunamganj    Jagannathpur    Chilaura Haldipur    Daukar    Shamdhal    24.738013    91.504176    99601100501    Somodhol GPS    2    439
+35    SUN-038    Sunamganj    Jagannathpur    Chilaura Haldipur    Khagaura    Khagaura    24.706784    91.480228    91601100509    Khagaura GPS    2    440
+36    SUN-039    Sunamganj    Jagannathpur    Chilaura Haldipur    Para Shimul    Sojonsree    24.716005    91.500624    91601100503    Sojonsree GPS    2    441
+37    SUN-040    Sunamganj    Jagannathpur    Chilaura Haldipur    Shaldigha    Shaldigha    24.707088    91.462071    99601100504    Shaldigha GPS    2    442
+38    SUN-041    Sunamganj    Jagannathpur    Raniganj    Ananta Golamalipur    Ananta Golamalipur    24.722918    91.533571    99601100602    Ananta Golam Ali GPS    1    443
+39    SUN-042    Sunamganj    Jamalganj    Jamalganj    Lakshmipur    Lakshmipur    24.969465    91.181595    91601060203    Lakshmipur GPS    2    444
+40    SUN-043    Sunamganj    Shantiganj    Durgapasha    Dakshin Bausi    Halderkandi    24.845665    91.494008    91601010212    Halderkandi GPS    2    445
+41    SUN-044    Sunamganj    Shantiganj    Paschim Birgaon    Maukhala    Shyamnagar    24.861401    91.367785    91601010504    Shyamnagar GPS    2    446
+42    SUN-045    Sunamganj    Shantiganj    Shimulbak    Kanthalia    Aktapara    24.930417    91.285750    99601119022    Aktapara-02 GPS    2    447
+43    SUN-046    Sunamganj    Sulla    Bahara    Pratappur    Nowapara    24.653742    91.314914    99601080311    Nowapara GPS    2    448
+44    SUN-047    Sunamganj    Sunamganj Sadar    Gourararang    Amritasri    Amritasri    25.053838    91.334268    91601011017    Omretoshree GPS    1    449
+45    SUN-048    Sunamganj    Sunamganj Sadar    Gourararang    Amritasri    Umedshree    25.046754    91.332311    99601010207    Umedshree GPS    2    450
+46    SUN-049    Sunamganj    Sunamganj Sadar    KURBAN NAGAR    Kairghat    Hasanpur    25.046577    91.446545    99601010302    Hasonpur Haji Kudratullah GPS    1    451
+47    SUN-050    Sunamganj    Sunamganj Sadar    KURBAN NAGAR    Kairghat    Hashun Bahar    25.052474    91.427305    91601011207    Hachhon Bahar GPS    2    452
+48    SUN-051    Sunamganj    Sunamganj Sadar    KURBAN NAGAR    Kairghat    Shapur    25.058048    91.446476    91601011204    Shapur GPS    1    453
+49    SUN-052    Sunamganj    Sunamganj Sadar    Mohanpur    Paschim Haripur    Voishber    24.998095    91.367384    91601010909    Bhoishber GPS    2    454
+50    SUN-053    Sunamganj    Sunamganj Sadar    Rangar Char    Dakshin Naygaon    Naygaon    25.121281    91.476635    99601010109    Noigang GPS    2    455
+51    SUN-054    Sunamganj    Sunamganj Sadar    Surma    Ghasigaon    Bhaisherpar    25.116581    91.426984    99601010116    Bhoisharpar GPS    2    456
+52    SUN-055    Sunamganj    Sunamganj Sadar    Surma    Saidpur    Saidpur    25.105296    91.401207    91601010822    Sayadpur GPS    1    457
+53    SUN-056    Sunamganj    Tahirpur    Uttar Badaghat    Jaspratap    Patargaon    25.126783    91.203623    99601050707    Patargaon GPS    2    458    Working drawing  not send from HQ
+54    SUN-057    Sunamganj    Chhatak    Dolar Bazar    Moddho Rampur    Rampur    24.911693    91.618021    91601041112    108 no Rampur GPS    1    459
+55    SUN-058    Sunamganj    Dharmapasha    Jaysri    Jaysri    Jaysri    24.953564    91.094746    99601070410    Jaysri Dakkhin GPS    1    460
+56    SUN-059    Sunamganj    Dowarabazar    Mannargaon    Mannargaon    Mannargaon    25.073699    91.499103    91601020706    Mannargaon GPS    1    461
+1    FAR-001    Faridpur    Alfadanga    Bana            23.31357    89.636493    91314070505    Belbayna GPS        462
+2    FAR-002    Faridpur    Alfadanga    Buraich            23.318727    89.703596    91314070108    Mirganj GPS        463
+3    FAR-005    Faridpur    Alfadanga    Gopalpur            23.290265    89.664538    91314071583    Char Katlashur GPS        464
+4    FAR-006    Faridpur    Alfadanga    Panchuria            23.350556    89.621667    91314070602    Char Narayandia GPS        465
+5    FAR-007    Faridpur    Alfadanga    Tagarbanda            23.253867    89.645988    91314070404    Char Danga GPS        466
+6    FAR-008    Faridpur    Bhanga    Algi            23.356542    89.929669    91314041104    15 No. Algi GPS        467
+7    FAR-009    Faridpur    Bhanga    Azimnagar            23.360703    90.0766    91314040203    34 No. Brahmanpara GPS        468
+8    FAR-010    Faridpur    Bhanga    Azimnagar            23.365721    90.062692    91314040201    Isshwardi GPS        469
+9    FAR-011    Faridpur    Bhanga    Gharua            23.308889    90.014444    91314041401    26 No. Hazarakanda GPS        470
+10    FAR-013    Faridpur    Bhanga    Manikdaha            23.462505    89.995036    91314040606    Manikdaha GPS        471
+11    FAR-015    Faridpur    Bhanga    Nurullaganj            23.432778    90.002778    91314040702    65 No. Mk Gangadhardi GPS        472
+12    FAR-016    Faridpur    Boalmari    Gunbaha            23.38784    89.640183    91314031104    60 No. Nader Chand GPS        473
+13    FAR-017    Faridpur    Boalmari    Gunbaha            23.397874    89.651288    91314031584    101 No. Alhaz Mozibar Rahman Amin Reni Nagor GPS        474
+14    FAR-018    Faridpur    Boalmari    Moyna            23.429444    89.650556    91314030404    56 No. Kandakul GPS        475
+15    FAR-019    Faridpur    Boalmari    Satair            23.497459    89.686605    99314030206    93 No. Paschim Kadirdi GPS        476
+16    FAR-022    Faridpur    Char Bhadrasan    Char Bhadrasan            23.555485    90.006601    99314010503    Purba B.S Dangi GPS        477
+17    FAR-023    Faridpur    Char Bhadrasan    Char Harirampur            23.577284    89.949204    99314010402    Bishai Matubbarer Dangi GPS        478
+18    FAR-027    Faridpur    Madhukhali    ARPARA            23.53291    89.563125    91314050307    Purba Arpara GPS        479
+19    FAR-028    Faridpur    Madhukhali    Bagat            23.507239    89.579198    99314080904    Kashinathpur Gps        480
+20    FAR-031    Faridpur    Madhukhali    Noapara            23.493377    89.609712    99314080203    77 No. Kadirpara GPS        481
+21    FAR-033    Faridpur    Nagarkanda    Pura Para            23.364444    89.907222    91314020104    Dulali GPS        482
+22    FAR-034    Faridpur    Nagarkanda    Pura Para            23.367676    89.885126    91314020105    43 No. Bagat GPS        483
+23    FAR-035    Faridpur    Sadarpur    Bhashanchar            23.540858    89.949361    99314089010    82 No. Char Chandpur Kolchuri GPS        484
+24    FAR-036    Faridpur    Sadarpur    Bhashanchar            23.48343    90.00636    91314080507    36 No. Purba Bhashanchar Gps        485
+25    FAR-037    Faridpur    Sadarpur    Bhashanchar            23.498319    89.958729    99314089011    83 No. Howlader Dangi GPS        486
+26    FAR-038    Faridpur    Sadarpur    Char Bishnupur            23.510087    89.983846    91314080101    45 No. Char Bishnupur Gps        487
+27    FAR-040    Faridpur    Sadarpur    Char Bishnupur            23.522665    90.025595    91314080108    Mulamertek GPS        488
+28    FAR-042    Faridpur    Sadarpur    Sadarpur            23.44937    90.027547    99314089003    75 No. Bisshyo Zaker Manjil GPS        489
+29    FAR-044    Faridpur    Saltha    Bhawal            23.430416    89.80751    99314021001    Purura Sdhur Para GPS        490
+30    FAR-045    Faridpur    Saltha    Majhardia            23.417706    89.844129    91314021701    Majherdia Gps        491
+31    FAR-046    Faridpur    Saltha    Ramkantapur            23.440116    89.768948    91314021204    Nidhi Patti GPS        492
+32    FAR-047    Faridpur    Faridpur Sadar    Gerda            23.54781    89.898138    91314010808    88 No. Bokail GPS        493
+33    FAR-048    Faridpur    Faridpur Sadar    Kanaipur            23.52605    89.787251    91314010611    65 No. Saiberia GPS        494
+34    FAR-049    Faridpur    Faridpur Sadar    Pourasava            23.60958    89.800824    91314010504    51 No. Sovarampur GPS        495
+35    FAR-050    Faridpur    Faridpur Sadar    Aliabad            23.585952    89.88232    91314010412    91 No. Shadipur GPS        496
+1    CTGP 1305    Chattagram    Anowara    7 No Anowara    Khilpara    Khilpara    22.23085    91.87162    411060705    Khilpara GPs    5    497
+2    CTGP652    Chattagram    Patiya    Kashyash    Pingala    Pingala    22.279333    91.920306    411051002    Pingola Nabin GPS    1    498
+3    CTGP645    Chattagram    Patiya    Kusumpura    Thana Mohira    Thana Mohira    22.3    91.880167    411050802    Thana Mohira GPS    5    499
+4    CTGP1203    Chattagram    Boalkhali    Poshchim Gomandi    Charkhidirpur    Charkhidirpur    22.38402    91.897    41107020901    Basrat Nagor GPS    5    500
+5    CTGP1204    Chattagram    Boalkhali    Poshchim Gomandi    Charkhijirpur    Charkhidirpur    22.34292    91.8998    41107020501    Purbo Char khijurpur GPS    1    501
+6    CTGP757    Chattagram    Rangunia    Lalanagar    Lalanagar    Lalanagar    22.531    92.074    411129201    Kalagazipara GPS    1    502
+7    CTGP1051    Chattagram    Satkania    Sadaha    Sadaha    Uttar Sadaha    22.10425    92.096111    411201501    106 No. Uttar Sadaha GPS    5    503
+8    CTGP1105    Chattagram    Sitakunda    Banshbaria    Banshbaria    Uttar Banshbaria    22.556722    91.70075    411149202    96 No. Uttar Banshbaria Rahman Para GPS    1    504
+9    CTGP1087    Chattagram    Sitakunda    Salimpur    Jongal Salimpur    Thana Mohira    22.392667    91.786417    411140103    S. M. Pilot GPS    1    505
+10    CTGP881    Chattagram    Raozan     Noapara    Noapara    Noapara    22.43397    91.91716    411021308    Noapara Muslim GPS    1    506
+11    CTGP589    Chattagram    Mirsharai    Wahedpur    Padua    Wahedpur    22.718306    91.596306    411131501    Padua Adarsho GPS    1    507
+12    CTGP594    Chattagram    Mirsharai    Mayani    Paschim Mayani    Paschim Mayani    22.729667    91.550694    411131303    Safiul Alam Adarsho GPS    1    508
+13    CTGP1207    Chattagram    Mirsharai    Haitkandi    Haitkandi    Dokkhin Haitkandi    22.6980444    91.5826736    411131401    Dakshin Haitkandi Chowdhuri  Para GPS    1    509
+14    CTGP1208    Chattagram    Mirsharai    Sahedkhali    Domkhali    Domkhali    22.6887056    91.5684102    411131604    Domkhali GPS    1    510
+15    CTGP1498    Chattagram    Mirsharai    4 No Dhum    Mobarok Ghona    Mobarokghona    22.893111    91.502889    411130407    33 No. Golokerhat GPS    1    511
+16    CTGP1504    Chattagram    Mirsharai    Maghadia    Moddho Moghadia    Badullapara    22.740056    91.519667    411131109    Badiullah Shelter cum GPS    1    512
+17    CTGP480    Chattagram    Hathazari    Guman mardan    Guman mardan    Guman mardan    22.57699    91.81543    411110402    Uttar goman mardan kadalbari GPS    1    513
+18    CTGP417    Chattagram    Fatikchari    Samitirhat    Nischintapur    Nischintapur    22.59978    91.83508    411041905    Omdamia Chowdhury GPS    5    514
+19    CTGP553    Chattagram    Mirsharai    Mithanala    Mi Thanala    Mi Thanala    22.789333    91.543167    411131001    Moddho Mithanala GPS    1    515
+20    CTGP1499    Chattagram    Anowara    Chatori    Dumuria    Dumuria    22.22989    91.91247    411060806    Dumuria Rudura    5    516
+21    CTGP138    Chattagram    Banshkhali    Sorol    Pairang    Pairang    22.024556    91.946694    411011307    65 No Pairang GPS    1    517
+22    CTGP1496    Chattagram    Banshkhali    Jaliaghata        Jaliaghata    22.02362    91.93222    411011306    64 Jaliaghata  GPS    1    518
+23    CTGP422    Chattagram    Fatikchari    Samitirhat    Purbo Dholoi    Purbo Sadek Nogor    22.59978    91.83508    411041605    110 No. Purbo Sadek Nagor Rahmania GPS    1    519
+24    CTGP710    Chattagram    Karnaphuli    Char Laksha    Char Farid    Char Farid    22.3025    91.853    411050104    4 No. Char Farid GPS    1    520
+25    CTGP571    Chattagram    Mirsharai    Mirshari    Mathbaria    Amantola    22.796833    91.550056    99411120402    Bishowdarbar GPS    1    521
+26    CTGP576    Chattagram    Mirsharai    Mogadiya    Moddhom Mogadiya    Shafiuulah Para    22.755944    91.537722    411131001    Safiullah Para GPS    1    522
+27    CTGP3221    Chattagram    Mirsharai    Haitkandi    Kurua    Tula Barya    22.685367    91.585517    411131405    123 No Kamor Ali GPS    1    523
+28    CTGP3201    Chattagram    Anowara    Barasath    Boalia    Boalia    22.165944    91.828    411060202    12 No Purbo Boalia GPS    1    524
+29    CTGP3206    Chattagram    Anowara    Boirag    Boirag    Purbo Boirag     22.193472    91.910639    411060107    Purbo Boirag GPS    1    525

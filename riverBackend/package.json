@@ -1,0 +1,20 @@
+{
+  "name": "river-backend",
+  "version": "1.0.0",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node --env-file=.env server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.5.2",
+    "helmet": "^8.2.0",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.0.0",
+    "mysql2": "^3.14.0",
+    "rate-limit-redis": "^5.0.0",
+    "redis": "^6.1.0"
+  }
+}
