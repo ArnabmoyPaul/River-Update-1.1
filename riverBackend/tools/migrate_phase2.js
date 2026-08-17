@@ -77,6 +77,57 @@ const GROUPS = [
     FOREIGN KEY (role_id) REFERENCES roles(id),
     FOREIGN KEY (permission_id) REFERENCES permissions(id))`);
 
+  // Pre-Phase-2 base tables — originally created ad hoc and never checked
+  // into schema.sql. Shaped to match the Phase-2-complete columns directly
+  // (the addCols loop below no-ops on every column since they already
+  // exist), so a fresh database only needs this script + schema.sql.
+  await q(`CREATE TABLE IF NOT EXISTS users (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    username VARCHAR(50) UNIQUE NOT NULL,
+    full_name VARCHAR(100),
+    pin_hash VARCHAR(255),
+    is_active TINYINT(1) DEFAULT 1,
+    password_hash VARCHAR(255) NOT NULL,
+    role_id INT NOT NULL,
+    group_id INT,
+    email VARCHAR(100) UNIQUE,
+    phone VARCHAR(20),
+    failed_login_attempts INT DEFAULT 0,
+    locked_until TIMESTAMP NULL,
+    last_login_at TIMESTAMP NULL,
+    last_login_ip VARCHAR(45),
+    password_changed_at TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP,
+    force_password_change TINYINT(1) DEFAULT 0,
+    device_id VARCHAR(255),
+    fcm_token VARCHAR(255),
+    is_verified TINYINT(1) DEFAULT 0,
+    created_by INT,
+    created_at TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    INDEX idx_role (role_id),
+    INDEX idx_active (is_active),
+    CONSTRAINT fk_users_role FOREIGN KEY (role_id) REFERENCES roles(id),
+    CONSTRAINT fk_users_group FOREIGN KEY (group_id) REFERENCES user_groups(id))`);
+
+  await q(`CREATE TABLE IF NOT EXISTS shelters (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    shelter_code VARCHAR(20) UNIQUE NOT NULL,
+    shelter_name VARCHAR(255),
+    district VARCHAR(100),
+    division VARCHAR(100),
+    latitude DECIMAL(10,8),
+    longitude DECIMAL(11,8),
+    status ENUM('active','inactive') DEFAULT 'active',
+    upazila VARCHAR(100),
+    union_name VARCHAR(100),
+    mouza VARCHAR(150),
+    village VARCHAR(150),
+    education_id VARCHAR(20),
+    option_no TINYINT,
+    note VARCHAR(255),
+    created_at TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP,
+    INDEX idx_search (shelter_code, shelter_name))`);
+
   await q(`CREATE TABLE IF NOT EXISTS refresh_tokens (
     id INT PRIMARY KEY AUTO_INCREMENT,
     user_id INT NOT NULL,
@@ -206,12 +257,21 @@ const GROUPS = [
     console.log('users role_id NOT NULL + FKs + indexes');
   }
 
-  // --- reports.report_type + hq_comments.commented_by_username ---
+  // --- reports.report_type + hq_comments (base table + column) ---
   if (!(await has('reports', 'report_type'))) {
     await q(`ALTER TABLE reports ADD COLUMN report_type
              ENUM('FIELD','LAB') NOT NULL DEFAULT 'FIELD'`);
     console.log('reports.report_type added');
   }
+  // Another pre-Phase-2 base table with no schema.sql entry — same story
+  // as users/shelters above.
+  await q(`CREATE TABLE IF NOT EXISTS hq_comments (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    report_uuid VARCHAR(36) NOT NULL,
+    comment TEXT NOT NULL,
+    commented_by VARCHAR(100),
+    created_at TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP,
+    is_read TINYINT(1) DEFAULT 0)`);
   if (!(await has('hq_comments', 'commented_by_username'))) {
     await q(`ALTER TABLE hq_comments
              ADD COLUMN commented_by_username VARCHAR(50) NULL`);
